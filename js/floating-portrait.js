@@ -10,12 +10,12 @@
   // === CONFIGURATION ===
   const config = {
     // Opacity range
-    minOpacity: 0.1,
-    maxOpacity: 0.32,
+    minOpacity: Number(portrait.dataset.minOpacity) || 0.1,
+    maxOpacity: Number(portrait.dataset.maxOpacity) || 0.32,
    
     // Size range (percentage of viewport)
-    minSize: 20,
-    maxSize: 80,
+    minSize: Number(portrait.dataset.minSize) || 20,
+    maxSize: Number(portrait.dataset.maxSize) || 80,
    
     // Breathing rhythm (milliseconds)
     minVisibleTime: 8000,     // 8 seconds minimum visible

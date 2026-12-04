@@ -368,6 +368,17 @@ header#home {
   transition: opacity 2.5s ease-in;
 }
 
+/* Book page: the heart from the cover, kept red */
+.haunting-portrait--heart img {
+  filter: none;
+}
+
+.haunting-portrait--heart ~ .book-page,
+.haunting-portrait--heart ~ .footer {
+  position: relative;
+  z-index: 1;
+}
+
 /* ================================
   CONTACT PAGE
   ================================ */
