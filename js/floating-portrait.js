@@ -43,16 +43,28 @@
     { bottom: '30%', right: '15%' },
   ];
 
+  // Book page: keep the heart on the right, around the middle,
+  // where the text is (the left side holds the images).
+  const rightPositions = [
+    { top: '50%', right: '2%', transform: 'translateY(-50%)' },
+    { top: '50%', right: '6%', transform: 'translateY(-50%)' },
+    { top: '45%', right: '10%', transform: 'translateY(-50%)' },
+    { top: '55%', right: '4%', transform: 'translateY(-50%)' },
+    { top: '30%', right: '5%' },
+    { bottom: '20%', right: '8%' },
+  ];
+  const pool = portrait.dataset.positions === 'right' ? rightPositions : positions;
+
   let lastPositionIndex = -1;
 
   // === GET RANDOM POSITION (avoid repeating) ===
   const getRandomPosition = () => {
     let index;
     do {
-      index = randomInt(0, positions.length - 1);
-    } while (index === lastPositionIndex && positions.length > 1);
+      index = randomInt(0, pool.length - 1);
+    } while (index === lastPositionIndex && pool.length > 1);
     lastPositionIndex = index;
-    return positions[index];
+    return pool[index];
   };
 
   // === CLEAR STYLES ===
