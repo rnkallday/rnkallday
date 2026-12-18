@@ -1540,6 +1540,40 @@ header#home {
 
 .book-review__text p:last-child { margin-bottom: 0; }
 
+.book-review--press {
+ margin-bottom: var(--space-lg);
+}
+
+.book-review--press .book-review__text p {
+ font-size: var(--text-xl);
+ font-weight: var(--font-weight-medium);
+ line-height: 1.45;
+ color: var(--color-black);
+}
+
+.book-review__source {
+ margin-top: var(--space-sm);
+ font-family: var(--font-primary);
+ font-size: var(--text-sm);
+ color: var(--color-gray);
+}
+
+.book-review__source a {
+ font-weight: var(--font-weight-bold);
+ color: var(--color-black);
+ border-bottom: 2px solid var(--color-cyan);
+}
+
+.book-reviews__label {
+ font-family: var(--font-primary);
+ font-size: var(--text-sm);
+ font-weight: var(--font-weight-semibold);
+ text-transform: uppercase;
+ letter-spacing: 0.1em;
+ color: var(--color-gray);
+ margin-bottom: var(--space-sm);
+}
+
 .book-reviews__more {
  display: inline-block;
  margin-top: var(--space-md);
