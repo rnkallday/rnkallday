@@ -1590,3 +1590,17 @@ header#home {
 @media (max-width: 768px) {
  .book-reviews { margin-top: var(--space-lg); }
 }
+
+/* Book page: audiobook art in the top slot */
+.book-voice__art {
+ display: block;
+ border-radius: var(--border-radius-md);
+ overflow: hidden;
+ box-shadow: var(--shadow-lg);
+}
+
+.book-voice__art img {
+ display: block;
+ width: 100%;
+ height: auto;
+}
